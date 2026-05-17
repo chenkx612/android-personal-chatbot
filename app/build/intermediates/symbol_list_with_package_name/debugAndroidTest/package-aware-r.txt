@@ -1,0 +1,3 @@
+com.deepseek.chat.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

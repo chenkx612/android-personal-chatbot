@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DeepSeek 聊天</string>
+    <string name="hint_api_key">API Key</string>
+    <string name="hint_system_prompt">系统提示词</string>
+    <string name="hint_message">输入消息...</string>
+    <string name="send">发送</string>
+    <string name="settings">设置</string>
+    <string name="save">保存</string>
+    <string name="default_system_prompt">你是一个乐于助人的助手。</string>
+    <string name="loading">加载中...</string>
+    <string name="error">发生错误</string>
+    <string name="api_key_hint">输入你的 DeepSeek API Key</string>
+    <string name="system_prompt_hint">自定义你的系统提示词</string>
+    <string name="new_topic">新话题</string>
+    <string name="start_new_topic">开始新话题</string>
+    <string name="topic_name_hint">输入话题名称（可选）</string>
+    <string name="new_topic_message">当前对话将保留在历史记录中，您将开始一个全新的对话。</string>
+</resources>

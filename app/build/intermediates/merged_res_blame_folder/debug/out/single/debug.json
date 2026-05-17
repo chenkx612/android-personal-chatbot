@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_user_message_background.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/user_message_background.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_ic_send.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/layout_item_message_assistant.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/layout/item_message_assistant.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/xml_backup_rules.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/layout_item_message_assistant.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/layout/item_message_assistant.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_assistant_message_background.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/assistant_message_background.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_ic_settings.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/layout_item_topic_divider.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/layout/item_topic_divider.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/layout_item_message_user.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/drawable_edit_text_background.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/layout_item_message_user.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/menu_main_menu.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/menu/main_menu.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/layout_dialog_settings.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/layout/dialog_settings.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/drawable_ic_new_topic.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/drawable/ic_new_topic.xml"
+    },
+    {
+        "merged": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-merged_res-37:/drawable_edit_text_background.xml.flat",
+        "source": "/Users/chenkx/.gradle/daemon/8.2/com.deepseek.chat.app-main-39:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "com.deepseek.chat.app-merged_res-37:/menu_main_menu.xml.flat",
+        "source": "com.deepseek.chat.app-main-39:/menu/main_menu.xml"
+    }
+]

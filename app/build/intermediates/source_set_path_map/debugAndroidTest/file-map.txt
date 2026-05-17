@@ -1,0 +1,6 @@
+com.deepseek.chat.test.app-annotation-experimental-1.3.0-0 /Users/chenkx/.gradle/caches/transforms-3/53e201e1c519ef1807304d065a17ebc1/transformed/annotation-experimental-1.3.0/res
+com.deepseek.chat.test.app-core-1.5.0-1 /Users/chenkx/.gradle/caches/transforms-3/a398584d6b5cd441ab396e8538531035/transformed/core-1.5.0/res
+com.deepseek.chat.test.app-androidTest-2 /Users/chenkx/android/app/build/generated/res/resValues/androidTest/debug
+com.deepseek.chat.test.app-mergeDebugAndroidTestResources-3 /Users/chenkx/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.deepseek.chat.test.app-mergeDebugAndroidTestResources-4 /Users/chenkx/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.deepseek.chat.test.app-merged_res-5 /Users/chenkx/android/app/build/intermediates/merged_res/debugAndroidTest
