@@ -7,6 +7,11 @@
         android:title="@string/new_topic"
         app:showAsAction="ifRoom" />
     <item
+        android:id="@+id/action_memory"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="记忆管理"
+        app:showAsAction="ifRoom" />
+    <item
         android:id="@+id/action_settings"
         android:icon="@drawable/ic_settings"
         android:title="@string/settings"
